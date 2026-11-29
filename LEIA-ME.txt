@@ -1,0 +1,1 @@
+Extraia este ZIP. Envie os arquivos extraídos para um repositório GitHub. No Render, crie um Web Service Python. Build Command: python build.py. Start Command: python server.py. Root Directory: vazio. Não envie o ZIP inteiro. Salas experimentais; não há sincronização completa dos enigmas. O servidor é básico, adequado para testes com amigos.
